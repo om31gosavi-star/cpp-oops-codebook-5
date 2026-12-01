@@ -1,0 +1,16 @@
+# Visual Studio build artifacts
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.ilk
+*.obj
+*.pdb
+*.pch
+*.idb
+
+# Build directories
+build/
+out/
